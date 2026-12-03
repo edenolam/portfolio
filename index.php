@@ -594,7 +594,7 @@
         <!--<p><i class="fa fa-phone fa-fw jb-text-white jb-xxlarge jb-margin-right"></i><a href="tel:0033661916148">0661916148</a>-->
         <!--</p>-->
         <p><i class="fa fa-envelope fa-fw jb-text-white jb-xxlarge jb-margin-right"> </i> <a
-                    href="mailto:edenolam.dev@gmail.com">edenolam.dev@gmail.com</a></p>
+                    href="mailto:contact@edenolam.com">contact@edenolam.com</a></p>
     </div>
     <br>
 <form action="sendmail.php" method="post" novalidate>
