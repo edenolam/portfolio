@@ -60,6 +60,18 @@
     </style>
 </head>
 <body class="jb-black">
+<audio id="background-music" src="audio/gnossienne-1.mp3" autoplay></audio>
+<script>
+    const backgroundMusic = document.getElementById('background-music');
+
+    document.addEventListener('click', () => {
+        if (backgroundMusic.paused && !backgroundMusic.ended) {
+            backgroundMusic.play().catch(() => {
+                // Le navigateur peut refuser la lecture selon ses réglages.
+            });
+        }
+    }, { once: true });
+</script>
 
 <!-- Icon Bar (Sidebar - hidden on small screens) -->
 <nav class="jb-sidebar jb-black jb-bar-block jb-small jb-hide-small jb-center">
