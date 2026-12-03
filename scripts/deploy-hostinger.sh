@@ -8,7 +8,7 @@ target=u262228329@185.166.188.94
 domain=/home/u262228329/domains/edenolam.com
 public="$domain/public_html"
 files=(index.php sendmail.php robots.txt sitemap.xml)
-directories=(css img js phpmailer)
+directories=(audio css img js phpmailer)
 
 [[ $mode == deploy || $mode == --dry-run ]]
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
