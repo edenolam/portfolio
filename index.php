@@ -242,6 +242,10 @@
 
         <!-- Testimonials -->
         <h3 class="jb-padding-24 jb-text-grey">Avis</h3>
+        <p><span class="jb-large jb-margin-right">Ian SPRUNCK</span> AI Project Management / Technical Project Management — Lamy Liaisons</p>
+        <p>Julien a contribué à la modernisation de nos plateformes de formation et de commerce en ligne.
+            Sa maîtrise de Symfony et de Magento, son autonomie et sa capacité à comprendre nos enjeux métiers
+            ont été particulièrement appréciées par nos équipes.</p><br>
  <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Avatar"
      class="jb-left jb-circle jb-margin-right" style="width:80px">
 <p><span class="jb-large jb-margin-right">Benoit</span> Sensio labs.</p>
