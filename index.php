@@ -303,37 +303,37 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">APPOINTMENT</span>
                     </a>
                 </p>
-                <!--<p class="jb-small jb-display-container">-->
-                <!--    <a href="https://archaeologist.edenolam.com/">-->
-                <!--        <img src="https://picsum.photos/400/200?random=4" alt="" title="Archaeologist"-->
-                <!--             style="width:100%; brightness(0.7);">-->
-                <!--        <span class="jb-display-middle jb-xlarge jb-text-white"-->
-                <!--              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">ARCHAEOLOGIST</span>-->
-                <!--    </a>-->
-                <!--</p>-->
+                <p class="jb-small jb-display-container">
+                    <a href="https://archaeologist.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=4" alt="" title="Archaeologist"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">ARCHAEOLOGIST</span>
+                    </a>
+                </p>
             </div>
 
-            <!--<div class="jb-half">-->
-            <!--    <p class="jb-small jb-display-container">-->
-            <!--        <a href="https://cv.edenolam.com/">-->
-            <!--            <img src="https://picsum.photos/400/200?random=5" alt="" title="CV"-->
-            <!--                 style="width:100%; brightness(0.7);">-->
-            <!--            <span class="jb-display-middle jb-xlarge jb-text-white"-->
-            <!--                  style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">CV</span>-->
-            <!--        </a>-->
-            <!--    </p>-->
-            <!--</div>-->
+            <div class="jb-half">
+                <p class="jb-small jb-display-container">
+                    <a href="https://cv.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=5" alt="" title="CV"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">CV</span>
+                    </a>
+                </p>
+            </div>
 
-            <!--<div class="jb-half">-->
-            <!--    <p class="jb-small jb-display-container">-->
-            <!--        <a href="https://formationhebreux.edenolam.com/">-->
-            <!--            <img src="https://picsum.photos/400/200?random=8" alt="" title="Formation Hébreu"-->
-            <!--                 style="width:100%; brightness(0.7);">-->
-            <!--            <span class="jb-display-middle jb-xlarge jb-text-white"-->
-            <!--                  style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">FORMATION HÉBREU</span>-->
-            <!--        </a>-->
-            <!--    </p>-->
-            <!--</div>-->
+            <div class="jb-half">
+                <p class="jb-small jb-display-container">
+                    <a href="https://formationhebreux.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=8" alt="" title="Formation Hébreu"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">FORMATION HÉBREU</span>
+                    </a>
+                </p>
+            </div>
 
             <div class="jb-half">
                 <p class="jb-small jb-display-container">
@@ -412,14 +412,14 @@
             </div>
 
             <div class="jb-half">
-                <!--<p class="jb-small jb-display-container">-->
-                <!--    <a href="https://liranyuzbegi.edenolam.com/">-->
-                <!--        <img src="https://picsum.photos/400/200?random=17" alt="" title="Liran Yuzbegi"-->
-                <!--             style="width:100%; brightness(0.7);">-->
-                <!--        <span class="jb-display-middle jb-xlarge jb-text-white"-->
-                <!--              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">LIRAN YUZBEGI</span>-->
-                <!--    </a>-->
-                <!--</p>-->
+                <p class="jb-small jb-display-container">
+                    <a href="https://liranyuzbegi.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=17" alt="" title="Liran Yuzbegi"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">LIRAN YUZBEGI</span>
+                    </a>
+                </p>
                 <p class="jb-small jb-display-container">
                     <a href="https://liste-ia.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=18" alt="" title="Liste IA"
@@ -449,24 +449,24 @@
                 </p>
             </div>
 
-            <!--<div class="jb-half">-->
-            <!--    <p class="jb-small jb-display-container">-->
-            <!--        <a href="https://ngybeautystudio.edenolam.com/">-->
-            <!--            <img src="https://picsum.photos/400/200?random=21" alt="" title="Ngy Beauty Studio"-->
-            <!--                 style="width:100%; brightness(0.7);">-->
-            <!--            <span class="jb-display-middle jb-xlarge jb-text-white"-->
-            <!--                  style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">NGY BEAUTY STUDIO</span>-->
-            <!--        </a>-->
-            <!--    </p>-->
-            <!--    <p class="jb-small jb-display-container">-->
-            <!--        <a href="https://ngyfrenchteacher.edenolam.com/">-->
-            <!--            <img src="https://picsum.photos/400/200?random=22" alt="" title="Ngy French Teacher"-->
-            <!--                 style="width:100%; brightness(0.7);">-->
-            <!--            <span class="jb-display-middle jb-xlarge jb-text-white"-->
-            <!--                  style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">NGY FRENCH TEACHER</span>-->
-            <!--        </a>-->
-            <!--    </p>-->
-            <!--</div>-->
+            <div class="jb-half">
+                <p class="jb-small jb-display-container">
+                    <a href="https://ngybeautystudio.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=21" alt="" title="Ngy Beauty Studio"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">NGY BEAUTY STUDIO</span>
+                    </a>
+                </p>
+                <p class="jb-small jb-display-container">
+                    <a href="https://ngyfrenchteacher.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=22" alt="" title="Ngy French Teacher"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">NGY FRENCH TEACHER</span>
+                    </a>
+                </p>
+            </div>
 
             <div class="jb-half">
                 <p class="jb-small jb-display-container">
@@ -507,14 +507,14 @@
             </div>
 
             <div class="jb-half">
-                <!--<p class="jb-small jb-display-container">-->
-                <!--    <a href="https://psychologuegozlan.edenolam.com/">-->
-                <!--        <img src="https://picsum.photos/400/200?random=27" alt="" title="Psychologue Gozlan"-->
-                <!--             style="width:100%; brightness(0.7);">-->
-                <!--        <span class="jb-display-middle jb-xlarge jb-text-white"-->
-                <!--              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">PSYCHOLOGUE GOZLAN</span>-->
-                <!--    </a>-->
-                <!--</p>-->
+                <p class="jb-small jb-display-container">
+                    <a href="https://psychologuegozlan.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=27" alt="" title="Psychologue Gozlan"
+                             style="width:100%; brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">PSYCHOLOGUE GOZLAN</span>
+                    </a>
+                </p>
                 <p class="jb-small jb-display-container">
                     <a href="https://rdvdoc.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=28" alt="" title="Rdv Doc"
