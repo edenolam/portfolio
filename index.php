@@ -447,7 +447,7 @@
 
             <div class="jb-half">
                 <p class="jb-small jb-display-container">
-                    <a href="https://liranyuzbegi.edenolam.com/">
+                    <a href="https://liranyuzbegi.com/">
                         <img src="https://picsum.photos/400/200?random=17" alt="" title="Liran Yuzbegi"
                              style="width:100%; brightness(0.7);">
                         <span class="jb-display-middle jb-xlarge jb-text-white"
@@ -698,12 +698,12 @@
     <p class="jb-small"><a href="https://indemnite.edenolam.com/">INDEMNITE</a></p>
     <p class="jb-small"><a href="https://intelligence-artificiel.edenolam.com/web/">INTELLIGENCE-ARTIFICIEL</a></p>
     <p class="jb-small"><a href="https://lexique-ia.edenolam.com/">LEXIQUE-IA</a></p>
-    <p class="jb-small"><a href="https://liranyuzbegi.edenolam.com/">LIRANYUZBEGI</a></p>
+    <p class="jb-small"><a href="https://liranyuzbegi.com/">LIRANYUZBEGI</a></p>
     <p class="jb-small"><a href="https://liste-ia.edenolam.com/">LISTE-IA</a></p>
     <p class="jb-small"><a href="http://lokisalle.edenolam.com/">LOKISALLE</a></p>
-    <p class="jb-small"><a href="http://minichat.edenolam.com/">MINICHAT</a></p>
-    <p class="jb-small"><a href="http://ngybeautystudio.edenolam.com/">NGYBEAUTYSTUDIO</a></p>
-    <p class="jb-small"><a href="http://ngyfrenchteacher.edenolam.com/">NGYFRENCHTEACHER</a></p>
+    <p class="jb-small"><a href="https://minichat.edenolam.com/">MINICHAT</a></p>
+    <p class="jb-small"><a href="https://ngybeautystudio.edenolam.com/">NGYBEAUTYSTUDIO</a></p>
+    <p class="jb-small"><a href="https://ngyfrenchteacher.edenolam.com/">NGYFRENCHTEACHER</a></p>
     <p class="jb-small"><a href="https://parimis.edenolam.com/">PARIMIS</a></p>
     <p class="jb-small"><a href="https://portfolio.edenolam.com/">PORTFOLIO</a></p>
     <p class="jb-small"><a href="https://portfolioifocop.edenolam.com/">PORTFOLIOIFOCOP</a></p>
