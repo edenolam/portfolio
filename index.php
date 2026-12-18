@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    
+
     <title>EdenOlam | Développeur PHP Symfony Freelance Levallois-Perret</title>
-    <meta name="description" content="Expert en développement PHP et Symfony (v3 à v7). EdenOlam conçoit vos logiciels métiers, API et sites web sur mesure. Plus de 10 ans d'expertise à votre service.">
-    <meta name="keywords" content="Développeur Symfony, Expert PHP, Freelance Symfony, Levallois-Perret, création logiciel sur mesure, API Platform, PHP 8">
+    <meta name="description"
+          content="Expert en développement PHP et Symfony (v3 à v7). EdenOlam conçoit vos logiciels métiers, API et sites web sur mesure. Plus de 10 ans d'expertise à votre service.">
+    <meta name="keywords"
+          content="Développeur Symfony, Expert PHP, Freelance Symfony, Levallois-Perret, création logiciel sur mesure, API Platform, PHP 8">
     <link rel="canonical" href="https://www.edenolam.com/">
 
     <meta property="og:type" content="website">
@@ -16,29 +18,36 @@
     <meta property="og:image" content="https://www.edenolam.com/img/mainlogo.png">
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "EdenOlam",
-      "image": "https://www.edenolam.com/img/mainlogo.png",
-      "description": "Développeur Web expert en PHP et Symfony.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Levallois-Perret",
-        "addressCountry": "FR"
-      },
-      "url": "https://www.edenolam.com",
-      "telephone": "+33661916148",
-      "priceRange": "€€",
-      "knowsAbout": ["Symfony", "PHP", "API Platform", "MySQL", "Architecture Logicielle"]
-    }
+        {
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            "name": "EdenOlam",
+            "image": "https://www.edenolam.com/img/mainlogo.png",
+            "description": "Développeur Web expert en PHP et Symfony.",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Levallois-Perret",
+                "addressCountry": "FR"
+            },
+            "url": "https://www.edenolam.com",
+            "telephone": "+33661916148",
+            "priceRange": "€€",
+            "knowsAbout": [
+                "Symfony",
+                "PHP",
+                "API Platform",
+                "MySQL",
+                "Architecture Logicielle"
+            ]
+        }
     </script>
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+          integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/jb.css">
-    
+
     <link rel="sitemap" type="application/xml" href="sitemap.xml">
 
     <style>
@@ -70,7 +79,7 @@
                 // Le navigateur peut refuser la lecture selon ses réglages.
             });
         }
-    }, { once: true });
+    }, {once: true});
 </script>
 
 <!-- Icon Bar (Sidebar - hidden on small screens) -->
@@ -126,72 +135,77 @@
     <div class="jb-content jb-justify jb-text-grey jb-padding-64" id="about">
         <h2 class="jb-text-grey">A propos</h2>
         <hr style="width:200px" class="jb-opacity">
- <p>
-    Expert en développement <strong>PHP / Symfony</strong>, j'accompagne les entreprises dans la création de solutions logicielles 
-    sur mesure et scalables. Mon approche ne se limite pas au code : je m'immerge dans vos <strong>besoins métiers</strong> 
-    pour concevoir des applications intuitives qui optimisent vos processus et simplifient la gestion de vos opérations au quotidien.
-</p>
-<p>
-    Que vous ayez besoin de moderniser une infrastructure existante (migration Symfony, refonte technique) ou de 
-    développer un nouveau système complexe à partir de zéro, je garantis un code <strong>performant, sécurisé et maintenable</strong>. 
-    Mon objectif est de transformer votre vision stratégique en une réalité logicielle robuste, capable d'évoluer avec votre croissance.
-</p>
-<h3 class="jb-padding-16 jb-text-grey">Expertise Technique</h3>
+        <p>
+            Expert en développement <strong>PHP / Symfony</strong>, j'accompagne les entreprises dans la création de
+            solutions logicielles
+            sur mesure et scalables. Mon approche ne se limite pas au code : je m'immerge dans vos <strong>besoins
+                métiers</strong>
+            pour concevoir des applications intuitives qui optimisent vos processus et simplifient la gestion de vos
+            opérations au quotidien.
+        </p>
+        <p>
+            Que vous ayez besoin de moderniser une infrastructure existante (migration Symfony, refonte technique) ou de
+            développer un nouveau système complexe à partir de zéro, je garantis un code <strong>performant, sécurisé et
+                maintenable</strong>.
+            Mon objectif est de transformer votre vision stratégique en une réalité logicielle robuste, capable
+            d'évoluer avec votre croissance.
+        </p>
+        <h3 class="jb-padding-16 jb-text-grey">Expertise Technique</h3>
 
-<p class="jb-wide">PHP 5 / 7 / 8 & Programmation Orientée Objet (POO)</p>
-<div class="jb-white">
-    <div class="jb-dark-grey" style="height:28px;width:95%"></div>
-</div>
+        <p class="jb-wide">PHP 5 / 7 / 8 & Programmation Orientée Objet (POO)</p>
+        <div class="jb-white">
+            <div class="jb-dark-grey" style="height:28px;width:95%"></div>
+        </div>
 
-<p class="jb-wide">Symfony (Versions 3 à 7) & Twig / Doctrine</p>
-<div class="jb-white">
-    <div class="jb-dark-grey" style="height:28px;width:90%"></div>
-</div>
+        <p class="jb-wide">Symfony (Versions 3 à 7) & Twig / Doctrine</p>
+        <div class="jb-white">
+            <div class="jb-dark-grey" style="height:28px;width:90%"></div>
+        </div>
 
-<p class="jb-wide">Bases de données MySQL / PostgreSQL / SQL</p>
-<div class="jb-white">
-    <div class="jb-dark-grey" style="height:28px;width:85%"></div>
-</div>
+        <p class="jb-wide">Bases de données MySQL / PostgreSQL / SQL</p>
+        <div class="jb-white">
+            <div class="jb-dark-grey" style="height:28px;width:85%"></div>
+        </div>
 
-<p class="jb-wide">Architecture API (REST / API Platform)</p>
-<div class="jb-white">
-    <div class="jb-dark-grey" style="height:28px;width:80%"></div>
-</div>
+        <p class="jb-wide">Architecture API (REST / API Platform)</p>
+        <div class="jb-white">
+            <div class="jb-dark-grey" style="height:28px;width:80%"></div>
+        </div>
 
-<p class="jb-wide">HTML5 / CSS3 / JavaScript (ES6)</p>
-<div class="jb-white">
-    <div class="jb-dark-grey" style="height:28px;width:75%"></div>
-</div>
+        <p class="jb-wide">HTML5 / CSS3 / JavaScript (ES6)</p>
+        <div class="jb-white">
+            <div class="jb-dark-grey" style="height:28px;width:75%"></div>
+        </div>
 
-<p class="jb-wide">Déploiement & Serveurs (Linux / Apache / Nginx)</p>
-<div class="jb-white">
-    <div class="jb-dark-grey" style="height:28px;width:70%"></div>
-</div>
+        <p class="jb-wide">Déploiement & Serveurs (Linux / Apache / Nginx)</p>
+        <div class="jb-white">
+            <div class="jb-dark-grey" style="height:28px;width:70%"></div>
+        </div>
 
         <br>
 
-<div class="jb-row jb-center jb-padding-16 jb-section jb-light-grey">
-    <div class="jb-quarter jb-section">
-        <i class="fa fa-calendar jb-xlarge"></i><br>
-        <span class="jb-xlarge">10+</span><br>
-        Années d'expérience
-    </div>
-    <div class="jb-quarter jb-section">
-        <i class="fa fa-code jb-xlarge"></i><br>
-        <span class="jb-xlarge">65+</span><br>
-        Projets livrés
-    </div>
-    <div class="jb-quarter jb-section">
-        <i class="fa fa-users jb-xlarge"></i><br>
-        <span class="jb-xlarge">40+</span><br>
-        Clients satisfaits
-    </div>
-    <div class="jb-quarter jb-section">
-        <i class="fa fa-coffee jb-xlarge"></i><br>
-        <span class="jb-xlarge">1k+</span><br>
-        Cafés bus
-    </div>
-</div>
+        <div class="jb-row jb-center jb-padding-16 jb-section jb-light-grey">
+            <div class="jb-quarter jb-section">
+                <i class="fa fa-calendar jb-xlarge"></i><br>
+                <span class="jb-xlarge">10+</span><br>
+                Années d'expérience
+            </div>
+            <div class="jb-quarter jb-section">
+                <i class="fa fa-code jb-xlarge"></i><br>
+                <span class="jb-xlarge">65+</span><br>
+                Projets livrés
+            </div>
+            <div class="jb-quarter jb-section">
+                <i class="fa fa-users jb-xlarge"></i><br>
+                <span class="jb-xlarge">40+</span><br>
+                Clients satisfaits
+            </div>
+            <div class="jb-quarter jb-section">
+                <i class="fa fa-coffee jb-xlarge"></i><br>
+                <span class="jb-xlarge">1k+</span><br>
+                Cafés bus
+            </div>
+        </div>
 
 
         <a href="img/cv-dev-julien-basquin.pdf"
@@ -201,40 +215,42 @@
 
 
         <!-- Grid for pricing tables -->
-<h3 class="jb-padding-16 jb-text-grey">Tarifs & Prestations</h3>
-<div class="jb-row-padding" style="margin:0 -16px">
-    <div class="jb-half jb-margin-bottom">
-        <ul class="jb-ul jb-white jb-center jb-opacity jb-hover-opacity-off">
-            <li class="jb-dark-grey jb-xlarge jb-padding-32">Pack Vitrine</li>
-            <li class="jb-padding-16">Web Design Responsive</li>
-            <li class="jb-padding-16">Développement Symfony / CMS</li>
-            <li class="jb-padding-16">Optimisation SEO & Performance</li>
-            <li class="jb-padding-16">
-                <h2>1 200 €</h2>
-                <span class="jb-opacity">à partir de / projet</span>
-            </li>
-            <li class="jb-light-grey jb-padding-24">
-                <a href="#contact" class="jb-button jb-white jb-padding-large jb-hover-black">Demander un devis</a>
-            </li>
-        </ul>
-    </div>
+        <h3 class="jb-padding-16 jb-text-grey">Tarifs & Prestations</h3>
+        <div class="jb-row-padding" style="margin:0 -16px">
+            <div class="jb-half jb-margin-bottom">
+                <ul class="jb-ul jb-white jb-center jb-opacity jb-hover-opacity-off">
+                    <li class="jb-dark-grey jb-xlarge jb-padding-32">Pack Vitrine</li>
+                    <li class="jb-padding-16">Web Design Responsive</li>
+                    <li class="jb-padding-16">Développement Symfony / CMS</li>
+                    <li class="jb-padding-16">Optimisation SEO & Performance</li>
+                    <li class="jb-padding-16">
+                        <h2>1 200 €</h2>
+                        <span class="jb-opacity">à partir de / projet</span>
+                    </li>
+                    <li class="jb-light-grey jb-padding-24">
+                        <a href="#contact" class="jb-button jb-white jb-padding-large jb-hover-black">Demander un
+                            devis</a>
+                    </li>
+                </ul>
+            </div>
 
-    <div class="jb-half">
-        <ul class="jb-ul jb-white jb-center jb-opacity jb-hover-opacity-off">
-            <li class="jb-dark-grey jb-xlarge jb-padding-32">Pack Applicatif</li>
-            <li class="jb-padding-16">Développement Logiciel Métier</li>
-            <li class="jb-padding-16">Architecture Base de Données</li>
-            <li class="jb-padding-16">Espace Client & API</li>
-            <li class="jb-padding-16">
-                <h2>2 800 €</h2>
-                <span class="jb-opacity">à partir de / projet</span>
-            </li>
-            <li class="jb-light-grey jb-padding-24">
-                <a href="#contact" class="jb-button jb-white jb-padding-large jb-hover-black">Démarrer un projet</a>
-            </li>
-        </ul>
-    </div>
-</div>
+            <div class="jb-half">
+                <ul class="jb-ul jb-white jb-center jb-opacity jb-hover-opacity-off">
+                    <li class="jb-dark-grey jb-xlarge jb-padding-32">Pack Applicatif</li>
+                    <li class="jb-padding-16">Développement Logiciel Métier</li>
+                    <li class="jb-padding-16">Architecture Base de Données</li>
+                    <li class="jb-padding-16">Espace Client & API</li>
+                    <li class="jb-padding-16">
+                        <h2>2 800 €</h2>
+                        <span class="jb-opacity">à partir de / projet</span>
+                    </li>
+                    <li class="jb-light-grey jb-padding-24">
+                        <a href="#contact" class="jb-button jb-white jb-padding-large jb-hover-black">Démarrer un
+                            projet</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
 
 
     </div>
@@ -242,32 +258,46 @@
 
         <!-- Testimonials -->
         <h3 class="jb-padding-24 jb-text-grey">Avis</h3>
-        <p><span class="jb-large jb-margin-right">Ian SPRUNCK</span> AI Project Management / Technical Project Management — Lamy Liaisons</p>
+
+        <img src="https://www.w3schools.com/w3images/avatar2.png" alt="Avatar"
+             class="jb-left jb-circle jb-margin-right" style="width:80px">
+        <p><span class="jb-large jb-margin-right">Ian SPRUNCK</span> AI Project Management / Technical Project
+            Management — Lamy Liaisons</p>
         <p>Julien a contribué à la modernisation de nos plateformes de formation et de commerce en ligne.
             Sa maîtrise de Symfony et de Magento, son autonomie et sa capacité à comprendre nos enjeux métiers
             ont été particulièrement appréciées par nos équipes.</p><br>
- <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Avatar"
-     class="jb-left jb-circle jb-margin-right" style="width:80px">
-<p><span class="jb-large jb-margin-right">Benoit</span> Sensio labs.</p>
-<p>Le travail en equipe avec julien est un plaisir, il sait se faire comprendre, et n'hesite pas a faire des
-    changements quand cela est necessaire.</p><br>
 
-<img src="https://www.w3schools.com/w3images/avatar_g2.jpg" alt="Avatar"
-     class="jb-left jb-circle jb-margin-right" style="width:80px">
-<p><span class="jb-large jb-margin-right">Danielle</span></p>
-<p>Julien Basquin a réalisé mon application pour gerer mes comptes clients, le travail et la maintenance sont
-    d'une qualité tres professionnel</p><br>
 
-<img src="https://www.w3schools.com/w3images/avatar6.png" alt="Avatar"
-     class="jb-left jb-circle jb-margin-right" style="width:80px">
-<p><span class="jb-large jb-margin-right">Marc</span> CTO Tech-Solutions</p>
-<p>Une expertise technique impressionnante sur l'écosystème Symfony. Julien est intervenu sur une architecture complexe et a livré un code propre et maintenable.</p><br>
+        <img src="https://www.w3schools.com/w3images/avatar2.png" alt="Avatar"
+             class="jb-left jb-circle jb-margin-right" style="width:80px">
+        <p><span class="jb-large jb-margin-right">Benoit</span> Sensio labs.</p>
+        <p>Le travail en equipe avec julien est un plaisir, il sait se faire comprendre, et n'hesite pas a faire des
+            changements quand cela est necessaire.</p><br>
 
-<img src="https://www.w3schools.com/w3images/avatar2.png" alt="Avatar"
-     class="jb-left jb-circle jb-margin-right" style="width:80px">
-<p><span class="jb-large jb-margin-right">Sophie</span> Directrice de Projet</p>
-<p>Julien est un développeur rigoureux qui comprend parfaitement les enjeux métiers. Il a su transformer nos besoins complexes en une interface intuitive et rapide.</p><br>
+
+        <img src="https://www.w3schools.com/w3images/avatar6.png" alt="Avatar"
+             class="jb-left jb-circle jb-margin-right" style="width:80px">
+        <p><span class="jb-large jb-margin-right">Danielle</span></p>
+        <p>Julien Basquin a réalisé mon application pour gerer mes comptes clients, le travail et la maintenance sont
+            d'une qualité tres professionnel</p><br>
+
+
+        <img src="https://www.w3schools.com/w3images/avatar2.png" alt="Avatar"
+             class="jb-left jb-circle jb-margin-right" style="width:80px">
+        <p><span class="jb-large jb-margin-right">Marc</span> CTO Tech-Solutions</p>
+        <p>Une expertise technique impressionnante sur l'écosystème Symfony. Julien est intervenu sur une architecture
+            complexe et a livré un code propre et maintenable.</p><br>
+
+
+        <img src="https://www.w3schools.com/w3images/avatar6.png" alt="Avatar"
+             class="jb-left jb-circle jb-margin-right" style="width:80px">
+        <p><span class="jb-large jb-margin-right">Sophie</span> Directrice de Projet</p>
+        <p>Julien est un développeur rigoureux qui comprend parfaitement les enjeux métiers. Il a su transformer nos
+            besoins complexes en une interface intuitive et rapide.</p><br>
         <!-- End About Section -->
+
+
+
 
         <!-- Portfolio Section -->
         <div class="jb-padding-64 jb-content" id="photos">
@@ -417,7 +447,7 @@
 
             <div class="jb-half">
                 <p class="jb-small jb-display-container">
-                    <a href="https://liranyuzbegi.edenolam.com/">
+                    <a href="https://liranyuzbegi.com/">
                         <img src="https://picsum.photos/400/200?random=17" alt="" title="Liran Yuzbegi"
                              style="width:100%; brightness(0.7);">
                         <span class="jb-display-middle jb-xlarge jb-text-white"
@@ -601,46 +631,49 @@
                     href="mailto:contact@edenolam.com">contact@edenolam.com</a></p>
     </div>
     <br>
-<form action="sendmail.php" method="post" novalidate>
-    <div class="jb-row-padding" style="margin:0 -16px">
-        <div class="jb-half">
-            <p>
-                <input class="jb-input jb-border" type="text" placeholder="Prénom & Nom" required name="name">
-            </p>
+    <form action="sendmail.php" method="post" novalidate>
+        <div class="jb-row-padding" style="margin:0 -16px">
+            <div class="jb-half">
+                <p>
+                    <input class="jb-input jb-border" type="text" placeholder="Prénom & Nom" required name="name">
+                </p>
+            </div>
+            <div class="jb-half">
+                <p>
+                    <input class="jb-input jb-border" type="email" placeholder="Email professionnel" required
+                           name="email">
+                </p>
+            </div>
         </div>
-        <div class="jb-half">
-            <p>
-                <input class="jb-input jb-border" type="email" placeholder="Email professionnel" required name="email">
-            </p>
-        </div>
-    </div>
 
-    <p>
-        <select class="jb-input jb-border jb-padding-16" name="subject" required>
-            <option value="" disabled selected>Quel est votre besoin ?</option>
-            <option value="vitrine">Site Vitrine / Refonte</option>
-            <option value="logiciel">Développement Logiciel / Symfony</option>
-            <option value="maintenance">Maintenance & Support</option>
-            <option value="autre">Autre demande</option>
-        </select>
-    </p>
+        <p>
+            <select class="jb-input jb-border jb-padding-16" name="subject" required>
+                <option value="" disabled selected>Quel est votre besoin ?</option>
+                <option value="vitrine">Site Vitrine / Refonte</option>
+                <option value="logiciel">Développement Logiciel / Symfony</option>
+                <option value="maintenance">Maintenance & Support</option>
+                <option value="autre">Autre demande</option>
+            </select>
+        </p>
 
-    <p>
-        <textarea class="jb-input jb-border jb-padding-16" placeholder="Décrivez votre projet en quelques lignes..." required name="message" rows="6"></textarea>
-    </p>
+        <p>
+            <textarea class="jb-input jb-border jb-padding-16" placeholder="Décrivez votre projet en quelques lignes..."
+                      required name="message" rows="6"></textarea>
+        </p>
 
-    <input type="text" name="website" style="display:none">
+        <input type="text" name="website" style="display:none">
 
-    <p class="jb-small">
-        <input type="checkbox" required name="rgpd"> En envoyant ce message, j'accepte le traitement de mes données pour la réponse à ma demande.
-    </p>
+        <p class="jb-small">
+            <input type="checkbox" required name="rgpd"> En envoyant ce message, j'accepte le traitement de mes données
+            pour la réponse à ma demande.
+        </p>
 
-    <p>
-        <button class="jb-button jb-black jb-padding-large" type="submit">
-            <i class="fa fa-paper-plane"></i> ENVOYER LA DEMANDE
-        </button>
-    </p>
-</form>
+        <p>
+            <button class="jb-button jb-black jb-padding-large" type="submit">
+                <i class="fa fa-paper-plane"></i> ENVOYER LA DEMANDE
+            </button>
+        </p>
+    </form>
 
     <!-- End Contact Section -->
 </div>
@@ -665,12 +698,12 @@
     <p class="jb-small"><a href="https://indemnite.edenolam.com/">INDEMNITE</a></p>
     <p class="jb-small"><a href="https://intelligence-artificiel.edenolam.com/web/">INTELLIGENCE-ARTIFICIEL</a></p>
     <p class="jb-small"><a href="https://lexique-ia.edenolam.com/">LEXIQUE-IA</a></p>
-    <p class="jb-small"><a href="https://liranyuzbegi.edenolam.com/">LIRANYUZBEGI</a></p>
+    <p class="jb-small"><a href="https://liranyuzbegi.com/">LIRANYUZBEGI</a></p>
     <p class="jb-small"><a href="https://liste-ia.edenolam.com/">LISTE-IA</a></p>
     <p class="jb-small"><a href="http://lokisalle.edenolam.com/">LOKISALLE</a></p>
-    <p class="jb-small"><a href="http://minichat.edenolam.com/">MINICHAT</a></p>
-    <p class="jb-small"><a href="http://ngybeautystudio.edenolam.com/">NGYBEAUTYSTUDIO</a></p>
-    <p class="jb-small"><a href="http://ngyfrenchteacher.edenolam.com/">NGYFRENCHTEACHER</a></p>
+    <p class="jb-small"><a href="https://minichat.edenolam.com/">MINICHAT</a></p>
+    <p class="jb-small"><a href="https://ngybeautystudio.edenolam.com/">NGYBEAUTYSTUDIO</a></p>
+    <p class="jb-small"><a href="https://ngyfrenchteacher.edenolam.com/">NGYFRENCHTEACHER</a></p>
     <p class="jb-small"><a href="https://parimis.edenolam.com/">PARIMIS</a></p>
     <p class="jb-small"><a href="https://portfolio.edenolam.com/">PORTFOLIO</a></p>
     <p class="jb-small"><a href="https://portfolioifocop.edenolam.com/">PORTFOLIOIFOCOP</a></p>
