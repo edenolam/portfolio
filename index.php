@@ -318,6 +318,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">AI</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://annuaire-entreprises.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=2" alt="" title="Annuaire Entreprises"
@@ -337,6 +340,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">APPOINTMENT</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://archaeologist.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=4" alt="" title="Archaeologist"
@@ -354,6 +360,17 @@
                              style="width:100%; brightness(0.7);">
                         <span class="jb-display-middle jb-xlarge jb-text-white"
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">CV</span>
+                    </a>
+                </p>
+            </div>
+
+            <div class="jb-half">
+                <p class="jb-small jb-display-container">
+                    <a href="https://films.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=6" alt="" title="Films"
+                             style="width:100%; filter:brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">FILMS</span>
                     </a>
                 </p>
             </div>
@@ -378,6 +395,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">FORMATION HTML</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://formationweb.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=10" alt="" title="Formation Web"
@@ -397,6 +417,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">FREEREADS</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://gestionlp.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=12" alt="" title="Gestion LP"
@@ -416,6 +439,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">INDEMNITÉ</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://intelligence-artificiel.edenolam.com/web/">
                         <img src="https://picsum.photos/400/200?random=14" alt="" title="Intelligence Artificielle"
@@ -435,6 +461,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">LANDING PAGE MANAGER</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://lexique-ia.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=16" alt="" title="Lexique IA"
@@ -454,6 +483,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">LIRAN YUZBEGI</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://liste-ia.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=18" alt="" title="Liste IA"
@@ -473,6 +505,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">LOKISALLE</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://minichat.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=20" alt="" title="Minichat"
@@ -492,6 +527,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">NGY BEAUTY STUDIO</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://ngyfrenchteacher.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=22" alt="" title="Ngy French Teacher"
@@ -511,6 +549,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">PARIMIS</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://portfolio.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=24" alt="" title="Portfolio"
@@ -530,6 +571,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">PORTFOLIO IFOCOP</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://prompt.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=26" alt="" title="Prompt IA"
@@ -549,6 +593,9 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">PSYCHOLOGUE GOZLAN</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://rdvdoc.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=28" alt="" title="Rdv Doc"
@@ -568,6 +615,20 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">REPASSAGE</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
+                <p class="jb-small jb-display-container">
+                    <a href="https://sabrinaelbaz.edenolam.com/">
+                        <img src="https://picsum.photos/400/200?random=33" alt="" title="Sabrina Elbaz"
+                             style="width:100%; filter:brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">SABRINA ELBAZ</span>
+                    </a>
+                </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://skinbychoice.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=30" alt="" title="Skin By Choice"
@@ -587,6 +648,20 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">TEST MARS</span>
                     </a>
                 </p>
+            </div>
+
+            <div class="jb-half">
+                <p class="jb-small jb-display-container">
+                    <a href="https://thila.eu/">
+                        <img src="https://picsum.photos/400/200?random=34" alt="" title="Thila"
+                             style="width:100%; filter:brightness(0.7);">
+                        <span class="jb-display-middle jb-xlarge jb-text-white"
+                              style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">THILA</span>
+                    </a>
+                </p>
+            </div>
+
+            <div class="jb-half">
                 <p class="jb-small jb-display-container">
                     <a href="https://todo.edenolam.com/">
                         <img src="https://picsum.photos/400/200?random=32" alt="" title="Todo"
@@ -606,9 +681,7 @@
                               style="text-shadow: 2px 2px 4px #000; font-weight: bold; width: 100%; text-align: center;">TSM RENOVATION</span>
                     </a>
                 </p>
-
             </div>
-
 
             <!-- End photo grid -->
         </div>
@@ -689,6 +762,7 @@
     <p class="jb-small"><a href="https://appointment.edenolam.com/">APPOINTMENT</a></p>
     <p class="jb-small"><a href="https://archaeologist.edenolam.com/">ARCHAEOLOGIST</a></p>
     <p class="jb-small"><a href="https://cv.edenolam.com/">CV</a></p>
+    <p class="jb-small"><a href="https://films.edenolam.com/">FILMS</a></p>
     <p class="jb-small"><a href="http://formationhebreux.edenolam.com/">FORMATION HEBREU</a></p>
     <p class="jb-small"><a href="https://formationhtml.edenolam.com/">FORMATIONHTML</a></p>
     <p class="jb-small"><a href="http://formationweb.edenolam.com/">FORMATION WEB</a></p>
@@ -711,8 +785,10 @@
     <p class="jb-small"><a href="https://psychologuegozlan.edenolam.com/">PSYCHOLOGUEGOZLAN</a></p>
     <p class="jb-small"><a href="https://rdvdoc.edenolam.com/">RDVDOC</a></p>
     <p class="jb-small"><a href="https://repassage.edenolam.com/">REPASSAGE</a></p>
+    <p class="jb-small"><a href="https://sabrinaelbaz.edenolam.com/">SABRINA ELBAZ</a></p>
     <p class="jb-small"><a href="https://skinbychoice.edenolam.com/">SKINBYCHOICE</a></p>
     <p class="jb-small"><a href="https://testmars.edenolam.com/">TESTMARS</a></p>
+    <p class="jb-small"><a href="https://thila.eu/">THILA</a></p>
     <p class="jb-small"><a href="https://todo.edenolam.com/">TODO</a></p>
     <p class="jb-small"><a href="https://tsm-renovation.edenolam.com/">TSM-RENOVATION</a></p>
 
